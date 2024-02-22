@@ -59,7 +59,7 @@ have a driving goal from the start.
 **Basic input() function:** Taking information from the user and storing it as variables. 
 **Basic print() function:** Learn to format output in readable ways. Can you make your script output small summaries? ("Your total bill is: $20")  
 **Mini-Project:** Try creating a text-based quiz. This reinforces control flow, string manipulation, and user interaction.  
-###Tips for Going Deeper  
+### Tips for Going Deeper  
 **"Explain to Yourself":** Regularly take a piece of code, even simple, and explain out loud what each line does—Solidifies understanding.  
 **Break Things on Purpose:** Change parts of the working code and observe errors. Understanding why code fails is valuable learning.  
 **Beyond Tutorials:** Start tiny personal projects. Want to analyze song lyrics? Calculate your monthly savings. Inject Python into real-world activities to boost motivation.  
